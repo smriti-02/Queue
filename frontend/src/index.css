@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+    /* Paper + ink */
+    --color-bg: #f6f4ef;
+    --color-text: #17171c;
+
+    /* Ticket-stamp blue (primary) */
+    --color-primary: #3548e0;
+    --color-primary-dark: #2635b8;
+    --color-primary-light: #eceefc;
+
+    /* Now-serving amber (accent) */
+    --color-accent: #ee9d2b;
+    --color-accent-dark: #d4841a;
+    --color-accent-light: #fdf1de;
+
+    --color-ink: #17171c;
+    --color-line: #e7e3d8;
+
+    --font-sans: "Inter", sans-serif;
+    --font-serif: "Space Grotesk", sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #bbb;
+}

@@ -1,0 +1,8 @@
+<svg data-logo="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 41">
+  <g id="logogram">
+    <path d="M2 8C2 5.79086 3.79086 4 6 4H36C38.2091 4 40 5.79086 40 8V16C37.5 16 35.5 18 35.5 20.5C35.5 23 37.5 25 40 25V33C40 35.2091 38.2091 37 36 37H6C3.79086 37 2 35.2091 2 33V25C4.5 25 6.5 23 6.5 20.5C6.5 18 4.5 16 2 16V8Z" fill="#3548E0"/>
+    <line x1="14" y1="7" x2="14" y2="34" stroke="#F6F4EF" stroke-width="2" stroke-dasharray="3 3.5"/>
+    <circle cx="24.5" cy="20.5" r="6" fill="#EE9D2B"/>
+    <text x="24.5" y="24" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="600" fill="#17171C" text-anchor="middle">Q</text>
+  </g>
+</svg>
