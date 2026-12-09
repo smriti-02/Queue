@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Local workspace notes
+01-TESTING-PLAYBOOK.md
+02-API-KEYS-AND-LINKS.md
+Project_Context.md
